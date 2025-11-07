@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/action_item1"
+        android:icon="@drawable/ic_choice1"
+        android:title="@string/choice_1"
+        android:orderInCategory="100"
+        app:showAsAction="ifRoom" />
+    <item
+        android:id="@+id/action_item2"
+        android:icon="@drawable/ic_choice2"
+        android:title="@string/choice_2"
+        android:orderInCategory="200"
+        app:showAsAction="always" />
+    <item
+        android:id="@+id/action_overflow"
+        android:title="@string/overflow_item"
+        android:orderInCategory="300"
+        app:showAsAction="never" />
+</menu>

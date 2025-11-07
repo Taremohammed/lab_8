@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Lab 8</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="home">Home</string>
+    <string name="dad_joke">Dad Joke</string>
+    <string name="exit">Exit</string>
+    <string name="choice_1">Choice 1</string>
+    <string name="choice_2">Choice 2</string>
+    <string name="overflow_item">Overflow Item</string>
+    <string name="clicked_item_1">You clicked on item 1</string>
+    <string name="clicked_item_2">You clicked on item 2</string>
+    <string name="clicked_overflow">You clicked on overflow item</string>
+    <!-- Added to address potential references -->
+    <string name="this_will_be_replaced_by_the_joke">Why did the scarecrow become a motivational speaker? Because he was outstanding in his field!</string>
+    <string name="more_options">More Options</string>
+    <string name="welcome_to_main_activity">Welcome to Main Activity!</string>
+</resources>
